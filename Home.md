@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-Visit [[Page2]].
+Visit [[Extra useless info]].
