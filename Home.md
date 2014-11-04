@@ -2,3 +2,7 @@
 
 Visit [[Extra useless info]].
 Or take a look at [[Hidden Page]]
+
+Some files:
+* [extra](extra)
+* [extra text](extra/text.txt)
