@@ -4,5 +4,6 @@ Visit [[Extra useless info]].
 Or take a look at [[Hidden Page]]
 
 Some files:
-* [extra](extra)
+* [extra](extra/)
 * [extra text](extra/text.txt)
+* [extra text](extra/script.js)
