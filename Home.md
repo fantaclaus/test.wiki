@@ -1,6 +1,6 @@
 ﻿Welcome to the test wiki!
 
-Visit [[Extra useless info]].
+Visit [[Extra useless info#header 2]].
 Or take a look at [[Hidden Page]]
 
 # Some files:
